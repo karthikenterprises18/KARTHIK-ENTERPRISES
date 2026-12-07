@@ -11,356 +11,407 @@
 <meta name="description" content="Karthik Enterprises - Properties, Admissions, Paddy Business, Documents, Visa and Insurance Services.">
 <meta name="theme-color" content="#080808">
 
-<!-- KE OFFICIAL STYLE BROWSER LOGO -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23080808'/%3E%3Ctext x='50' y='65' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='43' fill='%23d6ad55'%3EKE%3C/text%3E%3C/svg%3E">
+<!-- OFFICIAL WEBSITE LOGO / FAVICON -->
+<link rel="icon" type="image/png" href="logo.png">
 
 <style>
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-html{scroll-behavior:smooth}
+html{
+    scroll-behavior:smooth;
+}
 
 body{
-font-family:Arial,sans-serif;
-background:#080808;
-color:white;
-line-height:1.6;
+    font-family:Arial,sans-serif;
+    background:#080808;
+    color:white;
+    line-height:1.6;
 }
 
 :root{
---gold:#d6ad55;
---light:#f3d88b;
+    --gold:#d6ad55;
+    --light:#f3d88b;
 }
 
 a{
-text-decoration:none;
-color:inherit;
+    text-decoration:none;
+    color:inherit;
 }
 
+/* HEADER */
+
 header{
-position:sticky;
-top:0;
-z-index:1000;
-background:#090909;
-border-bottom:1px solid var(--gold);
-padding:12px 6%;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#090909;
+    border-bottom:1px solid var(--gold);
+    padding:12px 6%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
 }
 
 .brand{
-display:flex;
-align-items:center;
-gap:12px;
+    display:flex;
+    align-items:center;
+    gap:12px;
 }
 
-.ke-logo{
-width:58px;
-height:58px;
-border:2px solid var(--gold);
-border-radius:12px;
-display:flex;
-align-items:center;
-justify-content:center;
-background:linear-gradient(145deg,#242016,#080808);
-box-shadow:0 0 12px #d6ad5540;
-}
-
-.ke-logo span{
-font-size:27px;
-font-weight:bold;
-color:var(--gold);
-letter-spacing:-2px;
+.brand-logo{
+    width:58px;
+    height:58px;
+    object-fit:contain;
+    border-radius:10px;
 }
 
 .brand h2{
-color:var(--gold);
-font-size:19px;
-letter-spacing:1px;
+    color:var(--gold);
+    font-size:19px;
+    letter-spacing:1px;
 }
 
 .brand p{
-font-size:11px;
-color:#aaa;
+    font-size:11px;
+    color:#aaa;
 }
 
 nav{
-display:flex;
-flex-wrap:wrap;
-gap:18px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
 }
 
 nav a{
-font-size:13px;
-color:white;
+    font-size:13px;
+    color:white;
 }
 
-nav a:hover{color:var(--gold)}
+nav a:hover{
+    color:var(--gold);
+}
+
+/* HERO */
 
 .hero{
-min-height:550px;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:70px 20px;
-background:
-linear-gradient(#000b,#000d),
-url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85")
-center/cover;
+    min-height:550px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:70px 20px;
+    background:
+    linear-gradient(#000b,#000d),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
 }
 
-.hero-content{max-width:850px}
+.hero-content{
+    max-width:850px;
+}
 
 .hero h1{
-font-size:clamp(35px,6vw,62px);
-color:var(--gold);
-margin-bottom:15px;
+    font-size:clamp(35px,6vw,62px);
+    color:var(--gold);
+    margin-bottom:15px;
 }
 
 .hero h3{
-font-size:22px;
-margin-bottom:15px;
+    font-size:22px;
+    margin-bottom:15px;
 }
 
 .hero p{
-color:#ddd;
-margin-bottom:20px;
+    color:#ddd;
+    margin-bottom:20px;
 }
 
 .gold-btn{
-display:inline-block;
-background:linear-gradient(135deg,var(--light),#b78a35);
-color:#111;
-padding:13px 25px;
-border-radius:5px;
-font-weight:bold;
-margin:6px;
+    display:inline-block;
+    background:linear-gradient(135deg,var(--light),#b78a35);
+    color:#111;
+    padding:13px 25px;
+    border-radius:5px;
+    font-weight:bold;
+    margin:6px;
 }
 
-section{padding:70px 7%}
+/* COMMON SECTIONS */
+
+section{
+    padding:70px 7%;
+}
 
 .section-title{
-text-align:center;
-margin-bottom:35px;
+    text-align:center;
+    margin-bottom:35px;
 }
 
 .section-title h2{
-font-size:31px;
-color:var(--gold);
-margin-bottom:8px;
+    font-size:31px;
+    color:var(--gold);
+    margin-bottom:8px;
 }
 
-.section-title p{color:#aaa}
+.section-title p{
+    color:#aaa;
+}
 
-.services{background:#101010}
+/* SERVICES */
+
+.services{
+    background:#101010;
+}
 
 .service-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-gap:22px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:22px;
 }
 
 .service-card{
-background:linear-gradient(145deg,#191919,#0b0b0b);
-border:1px solid #57451f;
-border-radius:10px;
-padding:30px 22px;
-text-align:center;
-transition:.3s;
+    background:linear-gradient(145deg,#191919,#0b0b0b);
+    border:1px solid #57451f;
+    border-radius:10px;
+    padding:30px 22px;
+    text-align:center;
+    transition:.3s;
 }
 
 .service-card:hover{
-transform:translateY(-7px);
-border-color:var(--gold);
+    transform:translateY(-7px);
+    border-color:var(--gold);
 }
 
 .service-icon{
-font-size:42px;
-margin-bottom:12px;
+    font-size:42px;
+    margin-bottom:12px;
 }
 
 .service-card h3{
-color:var(--gold);
-font-size:19px;
-margin-bottom:12px;
+    color:var(--gold);
+    font-size:19px;
+    margin-bottom:12px;
 }
 
 .service-card p{
-color:#bbb;
-font-size:14px;
-min-height:65px;
-margin-bottom:20px;
+    color:#bbb;
+    font-size:14px;
+    min-height:65px;
+    margin-bottom:20px;
 }
 
 .card-link{
-display:inline-block;
-color:var(--gold);
-border:1px solid var(--gold);
-padding:9px 18px;
-border-radius:4px;
-font-size:13px;
-font-weight:bold;
+    display:inline-block;
+    color:var(--gold);
+    border:1px solid var(--gold);
+    padding:9px 18px;
+    border-radius:4px;
+    font-size:13px;
+    font-weight:bold;
 }
 
 .card-link:hover{
-background:var(--gold);
-color:#111;
+    background:var(--gold);
+    color:#111;
 }
 
+/* ABOUT */
+
 .about{
-text-align:center;
-background:#090909;
+    text-align:center;
+    background:#090909;
 }
 
 .about-content{
-max-width:850px;
-margin:auto;
-color:#ccc;
+    max-width:850px;
+    margin:auto;
+    color:#ccc;
 }
 
-.about-content strong{color:var(--gold)}
+.about-content strong{
+    color:var(--gold);
+}
 
-.contact{background:#111}
+/* CONTACT */
+
+.contact{
+    background:#111;
+}
 
 .contact-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-max-width:900px;
-margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    max-width:900px;
+    margin:auto;
 }
 
 .contact-box{
-background:#191919;
-border:1px solid #57451f;
-padding:25px;
-border-radius:8px;
-text-align:center;
+    background:#191919;
+    border:1px solid #57451f;
+    padding:25px;
+    border-radius:8px;
+    text-align:center;
 }
 
 .contact-box h3{
-color:var(--gold);
-margin-bottom:10px;
+    color:var(--gold);
+    margin-bottom:10px;
 }
 
 .contact-box a{
-color:#ddd;
-font-size:14px;
-overflow-wrap:anywhere;
+    color:#ddd;
+    font-size:14px;
+    overflow-wrap:anywhere;
 }
 
 .whatsapp{
-display:inline-block;
-background:var(--gold);
-color:#111;
-padding:12px 24px;
-margin-top:22px;
-border-radius:5px;
-font-weight:bold;
+    display:inline-block;
+    background:var(--gold);
+    color:#111;
+    padding:12px 24px;
+    margin-top:22px;
+    border-radius:5px;
+    font-weight:bold;
 }
 
-.feedback{background:#090909}
+/* FEEDBACK */
+
+.feedback{
+    background:#090909;
+}
 
 .feedback-form{
-max-width:600px;
-margin:auto;
-background:#151515;
-border:1px solid #57451f;
-border-radius:10px;
-padding:30px;
+    max-width:600px;
+    margin:auto;
+    background:#151515;
+    border:1px solid #57451f;
+    border-radius:10px;
+    padding:30px;
 }
 
 .feedback-form label{
-display:block;
-color:var(--gold);
-margin:14px 0 6px;
+    display:block;
+    color:var(--gold);
+    margin:14px 0 6px;
 }
 
 .feedback-form input,
 .feedback-form select,
 .feedback-form textarea{
-width:100%;
-padding:13px;
-background:#080808;
-color:white;
-border:1px solid #555;
-border-radius:5px;
-font-size:14px;
+    width:100%;
+    padding:13px;
+    background:#080808;
+    color:white;
+    border:1px solid #555;
+    border-radius:5px;
+    font-size:14px;
 }
 
 .feedback-form textarea{
-min-height:120px;
-resize:vertical;
+    min-height:120px;
+    resize:vertical;
 }
 
 .feedback-form button{
-width:100%;
-margin-top:20px;
-padding:14px;
-background:linear-gradient(135deg,var(--light),#b78a35);
-color:#111;
-border:0;
-border-radius:5px;
-font-size:15px;
-font-weight:bold;
-cursor:pointer;
+    width:100%;
+    margin-top:20px;
+    padding:14px;
+    background:linear-gradient(135deg,var(--light),#b78a35);
+    color:#111;
+    border:0;
+    border-radius:5px;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
 }
 
 .feedback-form button:disabled{
-opacity:.6;
-cursor:not-allowed;
+    opacity:.6;
+    cursor:not-allowed;
 }
 
 #feedbackStatus{
-text-align:center;
-margin-top:15px;
-color:var(--gold);
+    text-align:center;
+    margin-top:15px;
+    color:var(--gold);
 }
+
+/* FOOTER */
 
 footer{
-text-align:center;
-padding:25px 15px;
-background:#050505;
-border-top:1px solid #57451f;
-color:#aaa;
-font-size:13px;
+    text-align:center;
+    padding:25px 15px;
+    background:#050505;
+    border-top:1px solid #57451f;
+    color:#aaa;
+    font-size:13px;
 }
 
-footer span{color:var(--gold)}
+footer span{
+    color:var(--gold);
+}
+
+/* MOBILE */
 
 @media(max-width:700px){
-header{
-flex-direction:column;
-padding:12px 10px;
-}
-.brand h2{font-size:17px}
-nav{
-justify-content:center;
-gap:12px;
-}
-nav a{font-size:12px}
-.hero{min-height:470px}
-section{padding:55px 5%}
-.feedback-form{padding:22px 16px}
+
+    header{
+        flex-direction:column;
+        padding:12px 10px;
+    }
+
+    .brand h2{
+        font-size:17px;
+    }
+
+    nav{
+        justify-content:center;
+        gap:12px;
+    }
+
+    nav a{
+        font-size:12px;
+    }
+
+    .hero{
+        min-height:470px;
+    }
+
+    section{
+        padding:55px 5%;
+    }
+
+    .feedback-form{
+        padding:22px 16px;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+
 <div class="brand">
-<div class="ke-logo"><span>KE</span></div>
+
+<img src="logo.png"
+     alt="Karthik Enterprises Logo"
+     class="brand-logo">
+
 <div>
 <h2>KARTHIK ENTERPRISES</h2>
 <p>Your Trust. Our Commitment.</p>
 </div>
+
 </div>
 
 <nav>
@@ -370,24 +421,38 @@ section{padding:55px 5%}
 <a href="#contact">Contact</a>
 <a href="#feedback">Feedback</a>
 </nav>
+
 </header>
 
 <main>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
+
 <div class="hero-content">
+
 <h1>KARTHIK ENTERPRISES</h1>
+
 <h3>Your Trust. Our Commitment.</h3>
+
 <p>
 Your trusted destination for Properties, Admissions,
 Paddy Business, Documents, Visa Services and Insurance.
 </p>
+
 <a href="#services" class="gold-btn">EXPLORE SERVICES</a>
+
 <a href="#contact" class="gold-btn">CONTACT US</a>
+
 </div>
+
 </section>
 
+<!-- SERVICES -->
+
 <section class="services" id="services">
+
 <div class="section-title">
 <h2>OUR SERVICES</h2>
 <p>Explore our professional services</p>
@@ -433,13 +498,17 @@ Paddy Business, Documents, Visa Services and Insurance.
 </div>
 </section>
 
+<!-- ABOUT -->
+
 <section class="about" id="about">
+
 <div class="section-title">
 <h2>ABOUT US</h2>
 <p>Building trust through reliable service</p>
 </div>
 
 <div class="about-content">
+
 <p>
 Welcome to <strong>Karthik Enterprises</strong>.
 We aim to provide convenient assistance across multiple
@@ -447,16 +516,22 @@ service categories including Land & Properties,
 School & College Admissions, Paddy Business,
 Documents & Visa Services and Insurance.
 </p>
+
 <br>
+
 <p>
 Our commitment is to provide helpful guidance,
 transparent communication and customer-focused service.
 <strong>Your Trust. Our Commitment.</strong>
 </p>
+
 </div>
 </section>
 
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
+
 <div class="section-title">
 <h2>CONTACT US</h2>
 <p>Get in touch with Karthik Enterprises</p>
@@ -490,9 +565,13 @@ Chat with us
 WHATSAPP ENQUIRY
 </a>
 </div>
+
 </section>
 
+<!-- FEEDBACK -->
+
 <section class="feedback" id="feedback">
+
 <div class="section-title">
 <h2>CUSTOMER FEEDBACK</h2>
 <p>Your feedback helps us improve our services</p>
@@ -529,53 +608,68 @@ SUBMIT FEEDBACK
 <p id="feedbackStatus" aria-live="polite"></p>
 
 </form>
+
 </section>
 
 </main>
+
+<!-- FOOTER -->
 
 <footer>
 <p>© 2026 <span>Karthik Enterprises</span>. All Rights Reserved.</p>
 <p>Your Trust. Our Commitment.</p>
 </footer>
 
+<!-- FEEDBACK SCRIPT -->
+
 <script>
+
 const scriptURL = "https://script.google.com/macros/s/AKfycbwXAHK2N4uYqZofGCt-dReXaC8GcgaNr7uX6d8A1gt9ZiahJCQYbGZcq25KmTsYUXTT6w/exec";
 
 const form = document.getElementById("feedbackForm");
 const btn = document.getElementById("feedbackBtn");
 const statusMessage = document.getElementById("feedbackStatus");
 
-form.addEventListener("submit", async function(event) {
-event.preventDefault();
+form.addEventListener("submit", async function(event){
 
-btn.disabled = true;
-btn.innerText = "SENDING...";
-statusMessage.innerText = "Please wait...";
+    event.preventDefault();
 
-const data = Object.fromEntries(new FormData(form).entries());
+    btn.disabled = true;
+    btn.innerText = "SENDING...";
+    statusMessage.innerText = "Please wait...";
 
-try {
-await fetch(scriptURL, {
-method: "POST",
-mode: "no-cors",
-headers: {
-"Content-Type": "text/plain;charset=utf-8"
-},
-body: JSON.stringify(data)
+    const data = Object.fromEntries(
+        new FormData(form).entries()
+    );
+
+    try{
+
+        await fetch(scriptURL,{
+            method:"POST",
+            mode:"no-cors",
+            headers:{
+                "Content-Type":"text/plain;charset=utf-8"
+            },
+            body:JSON.stringify(data)
+        });
+
+        statusMessage.innerText =
+        "Request sent. Please verify email or sheet delivery.";
+
+        form.reset();
+
+    }catch(error){
+
+        statusMessage.innerText =
+        "Submission failed. Please try again.";
+
+    }
+
+    btn.disabled = false;
+    btn.innerText = "SUBMIT FEEDBACK";
+
 });
 
-statusMessage.innerText =
-"Request sent. Please verify email or sheet delivery.";
-form.reset();
-
-} catch(error) {
-statusMessage.innerText =
-"Submission failed. Please try again.";
-}
-
-btn.disabled = false;
-btn.innerText = "SUBMIT FEEDBACK";
-});
 </script>
 
 </body>
