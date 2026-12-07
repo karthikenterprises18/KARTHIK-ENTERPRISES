@@ -7,13 +7,26 @@
 
 <title>KARTHIK ENTERPRISES | Your Trust. Our Commitment.</title>
 
-<meta name="description" content="Karthik Enterprises - Properties, Admissions, Paddy Business, Passport, Visa and Insurance Services.">
+<meta name="description" content="Karthik Enterprises - Property, Admissions, Paddy Business, Documentation and Insurance Services.">
 
 <meta name="google-site-verification" content="6CQForgsseKcUx-SSJU3M2Gs5VBYjGpN7oZodUf7Ato">
 
 <link rel="icon" type="image/png" href="./logo.png">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
 <style>
+:root {
+    --gold: #d9ad55;
+    --gold-light: #f3d894;
+    --navy: #101d32;
+    --navy-light: #1c304d;
+    --white: #ffffff;
+    --muted: #64748b;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -21,359 +34,668 @@
     scroll-behavior: smooth;
 }
 
-:root {
-    --gold: #d4af37;
-    --dark: #080808;
-    --card: #151515;
-    --white: #ffffff;
-    --gray: #bdbdbd;
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f7f8fb;
+    color: #172033;
 }
 
-body {
-    background: var(--dark);
-    color: var(--white);
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
 header {
     width: 100%;
-    background: #050505;
-    border-bottom: 1px solid #55451d;
-    padding: 14px 7%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    background: rgba(12, 25, 44, 0.97);
+    color: white;
     position: sticky;
     top: 0;
     z-index: 1000;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
 }
 
-.logo-container {
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 13px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
-.brand-logo {
-    width: 60px;
-    height: 60px;
+.brand img {
+    width: 54px;
+    height: 54px;
     object-fit: contain;
-    display: block;
+    background: white;
+    border-radius: 12px;
+    padding: 3px;
 }
 
-.brand-name h2 {
-    color: var(--gold);
-    font-size: 19px;
-    letter-spacing: 1px;
+.brand h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--gold-light);
 }
 
-.brand-name p {
-    color: #ccc;
-    font-size: 11px;
+.brand span {
+    font-size: 10px;
+    color: #d9e0eb;
+    letter-spacing: 1.5px;
 }
 
-nav {
+.nav-links {
     display: flex;
-    gap: 22px;
     align-items: center;
+    gap: 20px;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-    transition: 0.3s;
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
 }
 
-nav a:hover {
-    color: var(--gold);
+.nav-links a:hover {
+    color: var(--gold-light);
+}
+
+.nav-contact {
+    background: var(--gold);
+    color: #142238 !important;
+    padding: 11px 17px;
+    border-radius: 30px;
 }
 
 .menu-btn {
     display: none;
-    color: var(--gold);
     background: none;
     border: none;
+    color: white;
     font-size: 28px;
     cursor: pointer;
 }
 
+/* HERO */
+
 .hero {
-    min-height: 580px;
-    padding: 100px 8%;
+    min-height: 590px;
     display: flex;
     align-items: center;
-    justify-content: center;
-    text-align: center;
     background:
-        linear-gradient(rgba(0,0,0,.82), rgba(0,0,0,.9)),
-        radial-gradient(circle at center, #544016, #080808 70%);
+    linear-gradient(90deg, rgba(8,20,38,.94), rgba(8,20,38,.72), rgba(8,20,38,.25)),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=85");
+    background-size: cover;
+    background-position: center;
+    color: white;
 }
 
 .hero-content {
-    max-width: 850px;
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+    padding: 90px 25px;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: var(--gold-light);
+    border: 1px solid rgba(243,216,148,.6);
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
 }
 
 .hero h1 {
-    color: var(--gold);
-    font-size: clamp(36px, 6vw, 65px);
-    line-height: 1.15;
-    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 70px);
+    line-height: 1.13;
+    max-width: 720px;
+    margin-bottom: 22px;
 }
 
-.hero h2 {
-    font-size: 25px;
-    margin-bottom: 15px;
+.hero h1 span {
+    color: var(--gold-light);
 }
 
 .hero p {
-    color: #ddd;
-    font-size: 17px;
-    margin-bottom: 30px;
+    max-width: 570px;
+    line-height: 1.8;
+    color: #e0e7f0;
+    font-size: 16px;
+    margin-bottom: 32px;
 }
 
-.gold-btn {
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn {
     display: inline-block;
-    background: var(--gold);
-    color: #080808;
-    text-decoration: none;
-    padding: 13px 27px;
-    border-radius: 5px;
-    font-weight: bold;
-    margin: 7px;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
     transition: .3s;
 }
 
-.gold-btn:hover {
-    background: white;
+.btn-gold {
+    background: var(--gold);
+    color: #142238;
+}
+
+.btn-gold:hover {
+    background: var(--gold-light);
     transform: translateY(-3px);
 }
 
-section {
-    padding: 75px 8%;
+.btn-outline {
+    border: 1px solid white;
+    color: white;
 }
 
-.section-title {
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+    background: var(--navy);
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     text-align: center;
-    margin-bottom: 40px;
+    padding: 24px 15px;
 }
 
-.section-title h2 {
-    color: var(--gold);
-    font-size: 34px;
-    margin-bottom: 10px;
+.trust-item {
+    padding: 8px;
+    border-right: 1px solid rgba(255,255,255,.15);
 }
 
-.section-title p {
-    color: var(--gray);
+.trust-item:last-child {
+    border: none;
 }
+
+.trust-item strong {
+    display: block;
+    color: var(--gold-light);
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.trust-item span {
+    font-size: 12px;
+    color: #d5dce7;
+}
+
+/* COMMON SECTION */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 85px 22px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading small {
+    color: #a57929;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    color: var(--navy);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* SERVICES */
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
 }
 
 .service-card {
-    background: var(--card);
-    border: 1px solid #40351b;
-    border-radius: 10px;
-    padding: 28px 22px;
-    text-align: center;
-    transition: .3s;
+    background: white;
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(18,35,58,.07);
+    transition: .35s;
+    border: 1px solid #edf0f5;
 }
 
 .service-card:hover {
-    transform: translateY(-7px);
-    border-color: var(--gold);
-    box-shadow: 0 5px 25px #d4af3720;
+    transform: translateY(-9px);
+    box-shadow: 0 18px 40px rgba(18,35,58,.14);
 }
 
-.service-icon {
-    font-size: 42px;
-    margin-bottom: 15px;
+.service-card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    display: block;
 }
 
-.service-card h3 {
-    color: var(--gold);
-    margin-bottom: 12px;
+.service-info {
+    padding: 24px;
 }
 
-.service-card p {
-    color: #ccc;
-    font-size: 14px;
-    margin-bottom: 20px;
+.service-info .number {
+    color: #b88935;
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 2px;
 }
 
-.service-card a {
-    color: var(--gold);
-    text-decoration: none;
-    font-weight: bold;
+.service-info h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin: 10px 0;
 }
 
-.about {
-    background: #101010;
-    text-align: center;
+.service-info p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 66px;
+}
+
+.service-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: #9a6b1e;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: #fff;
 }
 
 .about-content {
-    max-width: 850px;
+    max-width: 1200px;
     margin: auto;
-}
-
-.about-content p {
-    color: #ccc;
-    font-size: 16px;
-    margin-bottom: 15px;
-}
-
-.contact-grid {
+    padding: 80px 22px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
 }
 
-.contact-card {
-    background: var(--card);
-    border: 1px solid #40351b;
-    padding: 25px;
-    border-radius: 10px;
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 15px 15px 0 var(--gold-light);
+}
+
+.about-text small {
+    color: #a57929;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.about-text p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.about-points {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.about-points li {
+    margin: 13px 0;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.about-points li::before {
+    content: "✓";
+    color: #b88935;
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background:
+    linear-gradient(rgba(12,27,47,.94), rgba(12,27,47,.94)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.contact-inner {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 22px;
     text-align: center;
 }
 
-.contact-card h3 {
-    color: var(--gold);
-    margin-bottom: 10px;
+.contact-inner small {
+    color: var(--gold-light);
+    letter-spacing: 3px;
+    font-weight: 800;
 }
 
-.contact-card p,
-.contact-card a {
-    color: #ddd;
-    text-decoration: none;
+.contact-inner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.contact-inner p {
+    color: #d5deeb;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 35px 0;
+}
+
+.contact-card {
+    padding: 25px 15px;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 14px;
+}
+
+.contact-card .symbol {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.contact-card h3 {
+    color: var(--gold-light);
+    margin-bottom: 9px;
+    font-size: 16px;
+}
+
+.contact-card p, .contact-card a {
+    font-size: 13px;
+    color: white;
     overflow-wrap: anywhere;
 }
 
-.feedback {
-    background: #101010;
+/* FEEDBACK */
+
+.feedback-section {
+    background: #f7f8fb;
+    padding: 85px 20px;
+}
+
+.feedback-container {
+    max-width: 680px;
+    margin: auto;
+    background: white;
+    padding: 38px;
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(18,35,58,.09);
+}
+
+.feedback-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.feedback-heading small {
+    color: #a57929;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.feedback-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.feedback-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
 }
 
 .feedback-form {
-    max-width: 600px;
-    margin: auto;
-    background: var(--card);
-    padding: 30px;
-    border: 1px solid #40351b;
-    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .feedback-form input,
-.feedback-form textarea,
-.feedback-form select {
+.feedback-form select,
+.feedback-form textarea {
     width: 100%;
-    padding: 13px;
-    margin-bottom: 15px;
-    background: #080808;
-    border: 1px solid #555;
-    border-radius: 5px;
-    color: white;
-    font-size: 15px;
+    padding: 15px;
+    border: 1px solid #dce2eb;
+    border-radius: 9px;
+    background: #fbfcfe;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.feedback-form input:focus,
+.feedback-form select:focus,
+.feedback-form textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(217,173,85,.12);
 }
 
 .feedback-form textarea {
-    min-height: 120px;
+    min-height: 135px;
     resize: vertical;
 }
 
 .feedback-form button {
-    width: 100%;
+    padding: 16px;
     border: none;
+    border-radius: 30px;
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 800;
+    font-size: 15px;
     cursor: pointer;
-    font-size: 16px;
+    transition: .3s;
+}
+
+.feedback-form button:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+.feedback-form button:disabled {
+    opacity: .6;
+    cursor: wait;
 }
 
 #feedbackStatus {
-    color: var(--gold);
-    margin-top: 15px;
     text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
 }
+
+/* FOOTER */
 
 footer {
-    background: #030303;
-    border-top: 1px solid #55451d;
-    padding: 25px 8%;
+    background: #091426;
+    color: #cbd5e1;
     text-align: center;
+    padding: 28px 15px;
 }
 
-footer h3 {
-    color: var(--gold);
-    margin-bottom: 8px;
+footer strong {
+    color: var(--gold-light);
 }
 
 footer p {
-    color: #aaa;
-    font-size: 13px;
+    font-size: 12px;
+    margin: 7px 0;
 }
 
 .whatsapp-float {
     position: fixed;
-    right: 20px;
-    bottom: 20px;
-    background: #25d366;
+    right: 22px;
+    bottom: 22px;
+    width: 58px;
+    height: 58px;
+    background: #20c768;
     color: white;
-    text-decoration: none;
-    padding: 13px 17px;
-    border-radius: 50px;
-    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.25);
     z-index: 999;
-    box-shadow: 0 3px 15px #000;
 }
 
-@media(max-width: 768px) {
-    header {
-        padding: 12px 5%;
-    }
+/* MOBILE */
 
-    .brand-logo {
-        width: 48px;
-        height: 48px;
-    }
-
-    .brand-name h2 {
-        font-size: 15px;
-    }
-
+@media(max-width: 850px) {
     .menu-btn {
         display: block;
     }
 
-    nav {
+    .nav-links {
         display: none;
         position: absolute;
-        top: 74px;
+        top: 80px;
         left: 0;
         width: 100%;
-        background: #080808;
-        padding: 20px;
+        background: var(--navy);
         flex-direction: column;
-        border-bottom: 1px solid var(--gold);
+        padding: 25px;
+        gap: 22px;
     }
 
-    nav.active {
+    .nav-links.active {
         display: flex;
     }
 
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 560px) {
+    .brand h2 {
+        font-size: 16px;
+    }
+
+    .brand span {
+        font-size: 8px;
+    }
+
+    .brand img {
+        width: 45px;
+        height: 45px;
+    }
+
     .hero {
-        min-height: 500px;
-        padding: 75px 6%;
+        min-height: 540px;
     }
 
-    section {
-        padding: 60px 6%;
+    .hero-content {
+        padding: 75px 22px;
     }
 
-    .section-title h2 {
-        font-size: 28px;
+    .hero p {
+        font-size: 14px;
+    }
+
+    .trust-strip {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .trust-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,.15);
+        padding-bottom: 15px;
+    }
+
+    .trust-item:last-child {
+        border: none;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .about-text h2,
+    .contact-inner h2 {
+        font-size: 32px;
+    }
+
+    .feedback-container {
+        padding: 25px 18px;
+    }
+
+    .feedback-heading h2 {
+        font-size: 30px;
     }
 }
 </style>
@@ -381,236 +703,372 @@ footer p {
 
 <body>
 
+<!-- NAVIGATION -->
+
 <header>
-    <div class="logo-container">
-        <img src="./logo.png"
-             alt="Karthik Enterprises Logo"
-             class="brand-logo">
+    <nav class="navbar">
 
-        <div class="brand-name">
-            <h2>KARTHIK ENTERPRISES</h2>
-            <p>Your Trust. Our Commitment.</p>
+        <a href="#home" class="brand">
+            <img src="./logo.png" alt="Karthik Enterprises Logo">
+            <div>
+                <h2>KARTHIK ENTERPRISES</h2>
+                <span>YOUR TRUST. OUR COMMITMENT.</span>
+            </div>
+        </a>
+
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="#services" onclick="closeMenu()">Services</a>
+            <a href="#about" onclick="closeMenu()">About</a>
+            <a href="#contact" onclick="closeMenu()">Contact</a>
+            <a href="#feedback" onclick="closeMenu()">Feedback</a>
+            <a href="https://wa.me/918897766419" class="nav-contact">Contact Us</a>
         </div>
-    </div>
 
-    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
-
-    <nav id="navbar">
-        <a href="#home" onclick="closeMenu()">Home</a>
-        <a href="#services" onclick="closeMenu()">Services</a>
-        <a href="#about" onclick="closeMenu()">About</a>
-        <a href="#contact" onclick="closeMenu()">Contact</a>
-        <a href="#feedback" onclick="closeMenu()">Feedback</a>
     </nav>
 </header>
 
-<main>
+<!-- HERO -->
 
 <section class="hero" id="home">
     <div class="hero-content">
-        <h1>KARTHIK ENTERPRISES</h1>
-        <h2>Your Trust. Our Commitment.</h2>
+
+        <div class="hero-tag">WELCOME TO KARTHIK ENTERPRISES</div>
+
+        <h1>Your Vision.<br><span>Our Commitment.</span></h1>
+
         <p>
-            Your reliable destination for Business, Properties,
-            Education, Paddy Trading and Documentation Services.
+            Bringing multiple services together under one roof.
+            From business solutions to admissions and documentation,
+            we are committed to serving you with trust and dedication.
         </p>
 
-        <a href="#services" class="gold-btn">Explore Services</a>
-        <a href="#contact" class="gold-btn">Contact Us</a>
+        <div class="hero-buttons">
+            <a href="#services" class="btn btn-gold">Explore Our Services →</a>
+            <a href="https://wa.me/918897766419" class="btn btn-outline">Chat With Us</a>
+        </div>
+
     </div>
 </section>
 
-<section id="services">
-    <div class="section-title">
+<!-- TRUST STRIP -->
+
+<div class="trust-strip">
+
+    <div class="trust-item">
+        <strong>Trust</strong>
+        <span>Building lasting relationships</span>
+    </div>
+
+    <div class="trust-item">
+        <strong>Commitment</strong>
+        <span>Dedicated service</span>
+    </div>
+
+    <div class="trust-item">
+        <strong>Multiple Services</strong>
+        <span>One business destination</span>
+    </div>
+
+</div>
+
+<!-- SERVICES -->
+
+<section class="section" id="services">
+
+    <div class="section-heading">
+        <small>WHAT WE DO</small>
         <h2>Our Services</h2>
-        <p>Quality service. Trusted commitment.</p>
+        <p>Explore our range of services designed to help individuals, families and businesses.</p>
     </div>
 
     <div class="services-grid">
 
         <div class="service-card">
-            <div class="service-icon">🏡</div>
-            <h3>Land & Properties</h3>
-            <p>Property buying, selling and assistance for your property needs.</p>
-            <a href="properties.html">Explore More →</a>
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=85" alt="Property services">
+            <div class="service-info">
+                <span class="number">01 / PROPERTY</span>
+                <h3>Property Services</h3>
+                <p>Property-related assistance and support for your real estate needs.</p>
+                <a href="properties.html" class="service-link">Explore Services →</a>
+            </div>
         </div>
 
         <div class="service-card">
-            <div class="service-icon">🎓</div>
-            <h3>School & College Admissions</h3>
-            <p>Admission assistance and guidance for educational opportunities.</p>
-            <a href="admissions.html">Explore More →</a>
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="School and college admissions">
+            <div class="service-info">
+                <span class="number">02 / EDUCATION</span>
+                <h3>School & College Admissions</h3>
+                <p>Admission guidance and support to help students take their next step.</p>
+                <a href="admissions.html" class="service-link">Explore Services →</a>
+            </div>
         </div>
 
         <div class="service-card">
-            <div class="service-icon">🌾</div>
-            <h3>Paddy Business</h3>
-            <p>Paddy buying, selling and trading services.</p>
-            <a href="paddy-business.html">Explore More →</a>
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85" alt="Paddy business">
+            <div class="service-info">
+                <span class="number">03 / AGRICULTURE</span>
+                <h3>Paddy Business</h3>
+                <p>Paddy buying, selling and trading services with a commitment to trust.</p>
+                <a href="paddy-business.html" class="service-link">Explore Services →</a>
+            </div>
         </div>
 
         <div class="service-card">
-            <div class="service-icon">✈️</div>
-            <h3>Passport & Visa</h3>
-            <p>Passport, visa and abroad study documentation assistance.</p>
-            <a href="documents.html">Explore More →</a>
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=85" alt="Documentation services">
+            <div class="service-info">
+                <span class="number">04 / DOCUMENTS</span>
+                <h3>Documentation Services</h3>
+                <p>PAN Card, Passport, Visa and other documentation assistance.</p>
+                <a href="documents.html" class="service-link">Explore Services →</a>
+            </div>
         </div>
 
         <div class="service-card">
-            <div class="service-icon">🛡️</div>
-            <h3>Insurance Services</h3>
-            <p>Guidance and assistance for insurance-related services.</p>
-            <a href="insurance.html">Explore More →</a>
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85" alt="Insurance services">
+            <div class="service-info">
+                <span class="number">05 / PROTECTION</span>
+                <h3>Insurance Services</h3>
+                <p>Assistance in exploring insurance solutions for your needs.</p>
+                <a href="insurance.html" class="service-link">Explore Services →</a>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85" alt="Business support">
+            <div class="service-info">
+                <span class="number">06 / SUPPORT</span>
+                <h3>Business Support</h3>
+                <p>Connect with us for enquiries and assistance regarding our services.</p>
+                <a href="#contact" class="service-link">Get In Touch →</a>
+            </div>
         </div>
 
     </div>
+
 </section>
 
-<section class="about" id="about">
-    <div class="section-title">
-        <h2>About Us</h2>
-        <p>Welcome to Karthik Enterprises</p>
-    </div>
+<!-- ABOUT -->
+
+<section class="about-section" id="about">
 
     <div class="about-content">
-        <p>
-            Karthik Enterprises is committed to providing reliable
-            assistance across multiple services.
-        </p>
 
-        <p>
-            From properties and educational admissions to paddy
-            trading and documentation assistance, our goal is to
-            make every service simple and convenient.
-        </p>
-
-        <p>
-            Your trust is our strength. Your satisfaction is our priority.
-        </p>
-    </div>
-</section>
-
-<section id="contact">
-    <div class="section-title">
-        <h2>Contact Us</h2>
-        <p>We are here to help you.</p>
-    </div>
-
-    <div class="contact-grid">
-
-        <div class="contact-card">
-            <h3>📞 Phone</h3>
-            <a href="tel:+918897766419">+91 8897766419</a>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85" alt="Karthik Enterprises office">
         </div>
 
-        <div class="contact-card">
-            <h3>💬 WhatsApp</h3>
-            <a href="https://wa.me/918897766419" target="_blank">
-                Chat with us
-            </a>
-        </div>
+        <div class="about-text">
 
-        <div class="contact-card">
-            <h3>📧 Email</h3>
-            <a href="mailto:chintumegavath052006@gmail.com">
-                chintumegavath052006@gmail.com
-            </a>
+            <small>ABOUT OUR BUSINESS</small>
+
+            <h2>Built on Trust.<br>Driven by Commitment.</h2>
+
+            <p>
+                Karthik Enterprises aims to make essential services more accessible
+                through a single point of contact. We believe in honest communication,
+                dedicated support and building long-term relationships.
+            </p>
+
+            <ul class="about-points">
+                <li>Customer-focused approach</li>
+                <li>Multiple services under one roof</li>
+                <li>Committed support and assistance</li>
+                <li>Trust and transparency</li>
+            </ul>
+
+            <a href="#contact" class="btn btn-gold">Connect With Us →</a>
+
         </div>
 
     </div>
+
 </section>
 
-<section class="feedback" id="feedback">
-    <div class="section-title">
-        <h2>Customer Feedback</h2>
-        <p>Your feedback helps us improve.</p>
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-inner">
+
+        <small>LET'S CONNECT</small>
+
+        <h2>We Are Here To Help You</h2>
+
+        <p>Have a question or need assistance? Get in touch with Karthik Enterprises.</p>
+
+        <div class="contact-cards">
+
+            <div class="contact-card">
+                <div class="symbol">☎</div>
+                <h3>Call Us</h3>
+                <a href="tel:+918897766419">+91 8897766419</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="symbol">✉</div>
+                <h3>Email Us</h3>
+                <a href="mailto:chintumegavath052006@gmail.com">chintumegavath052006@gmail.com</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="symbol">◉</div>
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/918897766419">Message Us Directly</a>
+            </div>
+
+        </div>
+
+        <a href="https://wa.me/918897766419" class="btn btn-gold">Start a Conversation →</a>
+
     </div>
 
-    <form class="feedback-form" id="feedbackForm">
-
-        <input type="text" name="name"
-               placeholder="Your Name" required>
-
-        <input type="email" name="email"
-               placeholder="Your Email" required>
-
-        <select name="rating" required>
-            <option value="">Select Your Rating</option>
-            <option value="5 Stars">⭐⭐⭐⭐⭐ Excellent</option>
-            <option value="4 Stars">⭐⭐⭐⭐ Very Good</option>
-            <option value="3 Stars">⭐⭐⭐ Good</option>
-            <option value="2 Stars">⭐⭐ Fair</option>
-            <option value="1 Star">⭐ Needs Improvement</option>
-        </select>
-
-        <textarea name="message"
-                  placeholder="Write your feedback here..."
-                  required></textarea>
-
-        <button type="submit" class="gold-btn">
-            Submit Feedback
-        </button>
-
-        <p id="feedbackStatus"></p>
-    </form>
 </section>
 
-</main>
+<!-- CUSTOMER FEEDBACK -->
+
+<section class="feedback-section" id="feedback">
+
+    <div class="feedback-container">
+
+        <div class="feedback-heading">
+
+            <small>YOUR OPINION MATTERS</small>
+
+            <h2>Customer Feedback</h2>
+
+            <p>
+                Share your experience with Karthik Enterprises.
+                Your feedback helps us improve our services.
+            </p>
+
+        </div>
+
+        <form class="feedback-form" id="feedbackForm">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Enter Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter Your Email"
+            >
+
+            <select name="rating" required>
+                <option value="">Select Your Rating</option>
+                <option value="5 Stars">⭐⭐⭐⭐⭐ 5 Stars</option>
+                <option value="4 Stars">⭐⭐⭐⭐ 4 Stars</option>
+                <option value="3 Stars">⭐⭐⭐ 3 Stars</option>
+                <option value="2 Stars">⭐⭐ 2 Stars</option>
+                <option value="1 Star">⭐ 1 Star</option>
+            </select>
+
+            <textarea
+                name="feedback"
+                placeholder="Write Your Feedback Here..."
+                required
+            ></textarea>
+
+            <button type="submit" id="feedbackBtn">
+                SUBMIT FEEDBACK
+            </button>
+
+            <p id="feedbackStatus" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
 
 <footer>
-    <h3>KARTHIK ENTERPRISES</h3>
+
+    <strong>KARTHIK ENTERPRISES</strong>
+
     <p>Your Trust. Our Commitment.</p>
+
     <p>© 2026 Karthik Enterprises. All Rights Reserved.</p>
+
 </footer>
 
-<a class="whatsapp-float"
-   href="https://wa.me/918897766419"
-   target="_blank">
-   WhatsApp
-</a>
+<!-- FLOATING WHATSAPP -->
+
+<a href="https://wa.me/918897766419"
+   class="whatsapp-float"
+   aria-label="Chat on WhatsApp">✆</a>
 
 <script>
+
+/* MOBILE MENU */
+
 function toggleMenu() {
-    document.getElementById("navbar").classList.toggle("active");
+    document.getElementById("navLinks").classList.toggle("active");
 }
 
 function closeMenu() {
-    document.getElementById("navbar").classList.remove("active");
+    document.getElementById("navLinks").classList.remove("active");
 }
 
+/* CUSTOMER FEEDBACK */
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbwXAHK2N4uYqZofGCt-dReXaC8GcgaNr7uX6d8A1gt9ZiahJCQYbGZcq25KmTsYUXTT6w/exec";
+
 const feedbackForm = document.getElementById("feedbackForm");
-const feedbackStatus = document.getElementById("feedbackStatus");
 
-feedbackForm.addEventListener("submit", async function(event) {
-    event.preventDefault();
+feedbackForm.addEventListener("submit", async function(e) {
 
-    const submitButton = feedbackForm.querySelector("button");
-    submitButton.disabled = true;
-    submitButton.textContent = "Submitting...";
-    feedbackStatus.textContent = "";
+    e.preventDefault();
 
-    const scriptURL = "https://script.google.com/macros/s/AKfycbwXAHK2N4uYqZofGCt-dReXaC8GcgaNr7uX6d8A1gt9ZiahJCQYbGZcq25KmTsYUXTT6w/exec";
+    const btn = document.getElementById("feedbackBtn");
+    const status = document.getElementById("feedbackStatus");
+
+    btn.disabled = true;
+    btn.innerText = "SENDING...";
+    status.innerText = "";
+
+    const data = Object.fromEntries(
+        new FormData(feedbackForm).entries()
+    );
 
     try {
+
         await fetch(scriptURL, {
             method: "POST",
             mode: "no-cors",
-            body: new FormData(feedbackForm)
+            headers: {
+                "Content-Type": "text/plain;charset=utf-8"
+            },
+            body: JSON.stringify(data)
         });
 
-        feedbackStatus.textContent =
-            "Thank you! Your feedback has been submitted.";
+        status.style.color = "#167b45";
+        status.innerText =
+            "Request sent. Please verify that your feedback appears in the connected Google Sheet.";
 
         feedbackForm.reset();
 
     } catch (error) {
-        feedbackStatus.textContent =
-            "Unable to submit. Please try again later.";
-    } finally {
-        submitButton.disabled = false;
-        submitButton.textContent = "Submit Feedback";
+
+        status.style.color = "#c0392b";
+        status.innerText =
+            "Unable to send feedback. Please try again.";
+
     }
+
+    btn.disabled = false;
+    btn.innerText = "SUBMIT FEEDBACK";
+
 });
+
 </script>
 
 </body>
